@@ -56,8 +56,8 @@ importers:
   packages/web:
     dependencies:
       '@clerk/nextjs':
-        specifier: ^6.39.11
-        version: 6.39.11(next@15.5.29(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        specifier: ^6.39.12
+        version: 6.39.12(next@15.5.29(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@octokit/rest':
         specifier: ^21.0.2
         version: 21.1.1
@@ -114,8 +114,8 @@ packages:
     resolution: {integrity: sha512-U4+70Pc5ZS9osnCBCE5Jha/ciHM+Yp+CNMNC/7HvYbNRk1Ldd+f7qO65W5qfhu/TCv+/ozljlXXe9Nj8419DMA==}
     engines: {node: '>=10'}
 
-  '@clerk/backend@2.35.0':
-    resolution: {integrity: sha512-0tduKDKpl8dtWo05jb2MkY2yogO3dsk3Ej/t8RPLLrdaSL9uN9C79jhgJpeZ7EqmH/jVgsHHEa8NlifrcANNGg==}
+  '@clerk/backend@2.36.0':
+    resolution: {integrity: sha512-lfwPiBgRth9+XJuSCZIiBNq3LMVx9rxBJP5vtV6TFYbyp8Sl4215SkQdlBeQU/oVXBxYDBwfSOVggowPu77B0Q==}
     engines: {node: '>=18.17.0'}
 
   '@clerk/clerk-react@5.61.12':
@@ -126,8 +126,8 @@ packages:
       react: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
       react-dom: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
 
-  '@clerk/nextjs@6.39.11':
-    resolution: {integrity: sha512-7AofBBq1W8qZPQ3uAFpagHRVM1SaP2ZctgKMtcLlBb4diTXISqgNsUn9ymGIP0F58Mdxss501i1+1h0II54IEg==}
+  '@clerk/nextjs@6.39.12':
+    resolution: {integrity: sha512-YOHKSFN8iVhJXveX9VBoCDTR76+rMe/vUxTiUWbo7y6gE3Y6lmUYETJC3af4Ocrs7g7b707dLp5APSPXt/IR4A==}
     engines: {node: '>=18.17.0'}
     peerDependencies:
       next: ^13.5.7 || ^14.2.25 || ^15.2.3 || ^16
@@ -1035,7 +1035,7 @@ snapshots:
 
   '@alloc/quick-lru@5.3.0': {}
 
-  '@clerk/backend@2.35.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@clerk/backend@2.36.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@clerk/shared': 3.48.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@clerk/types': 4.101.29(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -1052,9 +1052,9 @@ snapshots:
       react-dom: 18.3.1(react@18.3.1)
       tslib: 2.8.1
 
-  '@clerk/nextjs@6.39.11(next@15.5.29(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@clerk/nextjs@6.39.12(next@15.5.29(@types/node@22.20.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@clerk/backend': 2.35.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@clerk/backend': 2.36.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@clerk/clerk-react': 5.61.12(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@clerk/shared': 3.48.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@clerk/types': 4.101.29(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
